@@ -1,16 +1,34 @@
-## Hi there 👋
+## 👋 Hi, I'm Iskander Saidani
 
-<!--
-**iskandersaidani/Iskandersaidani** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Master Student in Project Management & Entrepreneurship – FSEGT
+🎓 Graduate in Industrial Management – ISET Radès
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+##  About Me
+
+Interested in project management, entrepreneurship, and process optimization.
+I focus on improving systems using practical and efficient methods.
+
+---
+
+##  Skills
+
+* Project Management
+* Lean Tools (DMAIC, 5S, VSM)
+* Time and process Study
+* Excel, SPSS, PowerBi ...
+
+---
+
+##  Current Work
+
+Working on projects related to process improvement and business development.
+
+---
+
+##  Contact
+
+
+Email: (919kander@gmail.com)
+

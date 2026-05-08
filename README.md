@@ -16,7 +16,7 @@ I focus on improving systems using practical and efficient methods.
 
 * Project Management
 * Lean Tools (DMAIC, 5S, VSM)
-* Time and process Study
+* Time and process Study and analysis 
 * Excel, SPSS, PowerBi ...
 
 ---

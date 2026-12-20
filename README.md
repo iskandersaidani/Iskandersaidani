@@ -57,7 +57,7 @@ Chaque projet est séparé, avec son propre objectif. Le point commun : partir d
 | 🌱 **Connect'Jeunes** | Micro-missions pour donner une première expérience aux jeunes de 18 à 35 ans et répondre à des besoins ponctuels des entreprises. *« Une mission, une expérience, un avenir. »* |
 | ♻️ **Composteur bokashi** | Composteur d'appartement en 3 modules empilables : les déchets de cuisine deviennent du terreau, sans jardin. |
 | 🔑 **DAKKAMI** | PropTech dédiée au logement étudiant : trouver un logement adapté, plus simplement. |
-| 🎨 **[Chelet Skon](https://github.com/iskandersaidani/chelet-skon)** | Jeu de soirée tunisien « Le Dessinateur Intrus » : on dessine à tour de rôle, un intrus ne connaît que la catégorie. Application Android et version PC, français et arabe, hors ligne. Mot-clé du jeu : `chelet-skon`. |
+| 🎨 **[Chelet Skon](https://github.com/iskandersaidani/chelet-skon)** | Jeu de soirée tunisien « Le Dessinateur Intrus » : on dessine à tour de rôle, un intrus ne connaît que la catégorie. Application Android et version PC, français et arabe, hors ligne. Mot-clé du jeu : `chelet-skon`. [Télécharger gratuitement sur itch.io](https://iskander-saidani.itch.io/chelet-skon) |
 
 ## 🛠️ Ma boîte à outils
 
